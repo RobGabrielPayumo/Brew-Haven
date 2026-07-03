@@ -1,0 +1,589 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap");
+
+@font-face {
+  font-family: "Heading";
+  src: url("Carevo.ttf") format("truetype");
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #090909;
+  color: #f3f0ea;
+  margin: 0;
+}
+
+.container {
+  width: min(90%, 1100px);
+  margin: auto;
+  background-color: #121212;
+  box-shadow: 0 0 24px rgba(0, 0, 0, 0.4);
+}
+
+.hero-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 40px;
+  background: rgba(11, 11, 11, 0.88);
+  z-index: 2;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.hero-header .brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #f3f0ea;
+}
+
+.hero-header .logo {
+  width: 60px;
+  height: auto;
+}
+
+.hero-header .brand-name {
+  font-family: "Heading";
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: white;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+nav a {
+  position: relative;
+  color: #f3f0ea;
+  text-decoration: none;
+  font-size: 18px;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans", Arial, sans-serif;
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 2px;
+  background: #c48b5e;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s ease;
+}
+
+nav a:hover {
+  color: #d4a66b;
+  transform: translateY(-1px);
+}
+
+nav a:hover::after {
+  transform: scaleX(1);
+}
+
+.hero {
+  position: relative;
+  background-image: url("cafe.jpg");
+  background-size: cover;
+  background-position: center;
+  min-height: 45vh;
+  height: clamp(360px, 50vh, 520px);
+  color: #f3f0ea;
+  padding: 120px 30px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+}
+
+.hero h2 {
+  font-family: "Heading";
+  font-size: clamp(3rem, 5vw, 4.8rem);
+  margin: 0;
+  line-height: 1.02;
+}
+
+.about-page {
+  text-align: center;
+}
+
+.about-text {
+  position: absolute;
+  top: 50%;
+  left: 60px;
+  transform: translateY(-50%);
+  z-index: 1;
+}
+
+.about-text h2 {
+  font-family: "Heading";
+  font-size: clamp(3rem, 5vw, 4.8rem);
+  margin: 0;
+  line-height: 1.02;
+}
+
+.about-text p {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  max-width: 600px;
+  width: clamp(220px, 45%, 100%);
+  line-height: 1.6;
+  margin: 10px 0 0 0;
+  font-size: 1.03rem;
+  color: #f3f0ea;
+  white-space: nowrap;
+}
+
+.hero .hero-intro {
+  margin-bottom: 5px;
+  font-size: 1rem;
+  opacity: 0.85;
+}
+
+.hero p {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  max-width: 600px;
+  width: clamp(220px, 45%, 100%);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.hero button {
+  background: transparent;
+  color: #f3f0ea;
+  border: 2px solid #c48b5e;
+  padding: 16px 30px;
+  border-radius: 0px;
+  cursor: pointer;
+  align-self: flex-start;
+  font-size: 1.05rem;
+  font-weight: 600;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease, border-color 0.25s ease;
+}
+
+.hero button:hover {
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.28);
+  background-color: rgba(196, 139, 94, 0.15);
+  border-color: #d4a66b;
+}
+
+.visit-btn {
+  background: transparent;
+  color: #f3f0ea;
+  border: 2px solid #c48b5e;
+  padding: 16px 30px;
+  border-radius: 0px;
+  cursor: pointer;
+  align-self: flex-start;
+  font-size: 1.05rem;
+  font-weight: 600;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease, border-color 0.25s ease;
+  display: inline-block;
+  text-decoration: none;
+}
+
+.visit-btn:hover {
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.28);
+  background-color: rgba(196, 139, 94, 0.15);
+  border-color: #d4a66b;
+}
+
+.title,
+.hours-section {
+  text-align: center;
+  color: #c48b5e;
+  padding: 30px 15px 0;
+}
+
+.title h2,
+.hours-section .section-title {
+  font-family: "Montserrat", sans-serif;
+  font-size: clamp(2rem, 3vw, 2.8rem);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.about {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 30px;
+  flex-wrap: wrap;
+}
+
+.about div {
+  flex: 1 1 250px;
+  min-width: 220px;
+}
+
+.about p {
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.03rem;
+  line-height: 1.8;
+  color: #ded1c1;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: min(100%, 280px);
+  border: 1px solid #2f2f2f;
+  border-radius: 18px;
+  padding: 0;
+  text-align: left;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+  background: rgba(24, 24, 24, 0.98);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease, background 0.3s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.38);
+  border-color: #7e5b3f;
+  background: rgba(34, 28, 24, 0.95);
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.card:hover img {
+  transform: scale(1.03);
+  filter: brightness(1.05);
+}
+
+.card-content {
+  padding: 18px 16px 22px;
+}
+
+.card h3 {
+  margin: 0 0 8px;
+  color: #f3f0ea;
+  font-size: 1.25rem;
+  font-family: "Montserrat", sans-serif;
+  letter-spacing: 0.03em;
+}
+
+.card p {
+  color: #d3c8b8;
+  margin: 0 0 14px;
+  line-height: 1.75;
+}
+
+.card b {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 4px;
+  color: #fac683;
+  font-size: 1.05rem;
+  background: rgba(250, 198, 131, 0.1);
+  padding: 8px 12px;
+  border-radius: 999px;
+}
+
+.bottom {
+    
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+  flex-wrap: wrap;
+  font-family: "Montserrat", sans-serif;
+  text-transform: uppercase;
+  color: #c48b5e;
+}
+
+.bottom h2 {
+    font-size: clamp(2rem, 3vw, 2.8rem);
+}
+
+.hours-section {
+  width: min(100%, 760px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.hours-card {
+  width: 100%;
+  border: 1px solid #2f2f2f;
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+  background: rgba(24, 24, 24, 0.98);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease, background 0.3s ease;
+}
+
+.hours-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.32);
+  border-color: #7e5b3f;
+  background: rgba(34, 28, 24, 0.95);
+}
+
+.hours-card p {
+  color: #d4c8b6;
+  line-height: 1.75;
+  margin: 0 0 18px;
+}
+
+.hours-card table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.hours-card th,
+.hours-card td {
+  padding: 14px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.hours-card tbody tr:nth-child(even) {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.hours-card tbody tr:hover {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.hours-card td {
+  color: #d4c8b6;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+table,
+th,
+td {
+  border: 1px solid #333;
+}
+
+th {
+  background: #3f261d;
+  color: #f3f0ea;
+}
+
+th,
+td {
+  padding: 10px;
+}
+
+footer {
+  background-color: #3f261d;
+  color: #f3f0ea;
+  text-align: center;
+  padding: 16px 10px;
+  font-family: "Heading", Arial, Helvetica, sans-serif;
+  letter-spacing: 0.03em;
+  font-size: 0.95rem;
+}
+
+.about-sections {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 40px 30px;
+  flex-wrap: wrap;
+}
+
+.section-card {
+  flex: 1 1 280px;
+  min-width: 250px;
+  background-color: #1a1a1a;
+  border: 1px solid #2f2f2f;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.section-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.section-image {
+  width: 100%;
+  height: 250px;
+  background-color: #0f0f0f;
+  border-bottom: 1px solid #2f2f2f;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.section-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.section-image img:hover {
+  transform: scale(1.1);
+}
+
+.section-image img:active {
+  transform: scale(1.15);
+}
+
+.section-content {
+  padding: 25px;
+}
+
+.section-content h3 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.5rem;
+  color: #c48b5e;
+  margin: 0 0 15px 0;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.section-content p {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  font-size: 0.95rem;
+  color: #d4c8b6;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.menu-section {
+  padding: 40px 0;
+  border-bottom: 1px solid #2f2f2f;
+}
+
+.menu-section:last-child {
+  border-bottom: none;
+}
+
+.section-title {
+  text-align: center;
+  color: #c48b5e;
+  padding: 0 15px 30px;
+}
+
+.section-title h2 {
+  font-family: "Montserrat", sans-serif;
+  font-size: clamp(2rem, 3vw, 2.8rem);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.contact-details {
+  margin-top: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contact-details p {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  font-size: 0.95rem;
+  color: #d4c8b6;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.contact-details h4 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.9rem;
+  color: #c48b5e;
+  margin: 15px 0 10px 0;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.social-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.social-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.social-icon {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.social-link a {
+  color: #d4a66b;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  transition: color 0.3s ease;
+}
+
+.social-link a:hover {
+  color: #f3f0ea;
+}
+
+@media (max-width: 700px) {
+  .hero nav {
+    top: 12px;
+    right: 20px;
+    gap: 14px;
+    padding: 8px 14px;
+  }
+
+  nav a {
+    font-size: 0.95rem;
+  }
+
+  .hero {
+    padding: 30px 20px;
+  }
+
+  .hero p {
+    width: 100%;
+  }
+
+  .about,
+  .bottom {
+    padding: 20px;
+  }
+
+  .menu {
+    padding: 20px;
+  }
+}

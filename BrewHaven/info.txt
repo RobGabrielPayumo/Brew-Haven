@@ -1,0 +1,16 @@
+<div>
+          <h2>Contact Us</h2>
+
+          <p>📍 Angeles City, Pampanga</p>
+
+          <p>📧 info@brewhaven.com</p>
+
+          <p>📞 +63 912 345 6789</p>
+
+          <h4>Socials</h4>
+
+          <p><a href="https://facebook.com">facebook.com/brewhavencafe</a></p>
+
+          <p><a href="https://instagram.com">instagram.com/brewhavencafe</a></p>
+        </div>
+      </div>
